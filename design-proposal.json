@@ -1,0 +1,30 @@
+{
+  "site": "theasamaia",
+  "industry": "wellness-resort",
+  "style": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#59 Kinetic Typography"]
+  },
+  "fonts": ["Montserrat"],
+  "palette": ["#9d6644", "#44536a", "#f1efea", "#1f2530"],
+  "hero": "full-bleed resort video under a solid cream header, light uppercase headline rising word by word from a clip mask in the lower left, copper booking button",
+  "sections": [
+    "video hero",
+    "offset black-and-white walkway photo with overlapping colour aerial plus press logo strip",
+    "dark navy wellness index: six large light-weight names switching a full-height photo",
+    "gladak stay switcher with room facts and amenity chips",
+    "4px-gap facilities mosaic with heading tile",
+    "four tall package columns with member offer strip",
+    "dining collage with kingfisher illustration",
+    "two counter-moving gallery ribbons",
+    "testimonial with guest-name selector beside black-and-white portrait",
+    "three-panel contact close echoing the original footer (jungle + logo, details, copper booking panel)",
+    "one-line footer"
+  ],
+  "motifs": ["vintage botanical bird illustrations from the original site (kingfisher, bird of paradise)", "copper wave stroke from the logo mark"],
+  "components": ["KineticHeadline", "WellnessIndex", "StaySwitcher", "FacilitiesMosaic", "GalleryRibbons", "GuestVoices", "ContactTriptych"],
+  "header": "sticky solid cream, copper A-mark + Montserrat wordmark left, menu centre-right, copper Book now",
+  "footer": "single line on deep navy"
+}

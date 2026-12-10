@@ -1,0 +1,55 @@
+{
+  "site": "theasamaia",
+  "originalUrl": "https://theasamaia.com/",
+  "originalDomain": "theasamaia.com",
+  "siteType": "single-page",
+  "industry": "wellness-resort",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Montserrat (closest Google match to the logo wordmark; original site uses Adobe Typekit kits)",
+    "allowed": ["Montserrat"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#9d6644", "#44536a"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#59 Kinetic Typography"]
+  },
+  "notes": [
+    "User: gaps between elements no more than 5px; sections edge to edge.",
+    "User: no play/pause buttons, no slide numbers on sliders or moving images.",
+    "User: Vercel storage must stay small; images pre-sized to WebP locally, next/image unoptimized."
+  ]
+}
